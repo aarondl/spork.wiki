@@ -10,8 +10,8 @@ class Base {
 
 // derived.h
 class Derived : public Base {
-    Foo<Blah> doSomething(Baz stuff);
-//  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ copy pasta
+    Foo<Blah> doSomething(Baz stuff) override;
+//  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ copy pasta
 //                            ^^^^^ unused var name that may not match the base name,
 //                                  causing confusion and extra work refactoring
 }
